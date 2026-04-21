@@ -83,15 +83,6 @@ pip install numpy pandas matplotlib seaborn scikit-learn tensorflow keras
 
 ---
 
-## 🧑‍💻 Author
-
-**Guneet Singh Bagga**
-
-* GitHub: https://github.com/singuneet
-* LinkedIn: https://linkedin.com/in/guneet-singh-bagga-86b42a221
-
----
-
 ## 📌 Notes
 
 * Ensure datasets are placed correctly before running notebooks.
